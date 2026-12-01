@@ -104,6 +104,7 @@ From "Sporttest Sicherheitsbehörden Kanton 30+ Neu.pdf":
 - Über mich: new box "Mein Sport" second (after Beruf), replaces the old "Sport" box: Football 1992–2026 NLA/NLB/NLC, Marathon, Triathlon, 5× Ironman, Kampfsport
 - Preise: intro line "1 Session = 2 Stunden" under "Wähle deine Mission"
 - Behörden-Sporttest CHF 1'400.– or 4 × 375.–; 10er-Abo CHF 1'200.–, Einzelsession CHF 135.–; Coaching nach Mass gets the Sportbetreuung line
+- Pricing footnote gets `text-pretty` so "Zug." doesn't end up alone on the last line
 
 ## Business cards (23 Nov)
 
