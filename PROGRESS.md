@@ -92,6 +92,19 @@ scripts/og-image.sh       `npm run og`: renders public/og-image.jpg
 - Coordinates in hero and footer: 47.1795°N 8.5553°E (from the client)
 - Real contact details; e-mail and phone are links
 
+## Client feedback (24 Nov)
+
+- Stats: "30+ Jahre" label now "Leistungssport: American Football, Ironman, Marathon"
+- More feedback announced – collect and apply as it comes
+
+## Client feedback (1 Dec)
+
+From "Sporttest Sicherheitsbehörden Kanton 30+ Neu.pdf":
+- Stats: "15 Jahre Sicherheitsbehörden Kanton" (also in the Beruf box); 30+ label adds Triathlon
+- Über mich: new box "Mein Sport" second (after Beruf), replaces the old "Sport" box: Football 1992–2026 NLA/NLB/NLC, Marathon, Triathlon, 5× Ironman, Kampfsport
+- Preise: intro line "1 Session = 2 Stunden" under "Wähle deine Mission"
+- Behörden-Sporttest CHF 1'400.– or 4 × 375.–; 10er-Abo CHF 1'200.–, Einzelsession CHF 135.–; Coaching nach Mass gets the Sportbetreuung line
+
 ## Business cards (23 Nov)
 
 Figma page **Visitenkarten** (node `19:35`) in the same file. Cards are 85 × 55 mm, built at 1 px = 1 pt so a Figma PDF export comes out at real size. Fonts as on the site (Archivo Black, Geist, JetBrains Mono); logo is an instance of the logo component.
@@ -112,7 +125,7 @@ Figma page **Visitenkarten** (node `19:35`) in the same file. Cards are 85 × 55
 ## Next
 
 - Open questions sent to Thomas (`Fragen an Thomas.txt`): Premium title ("Coaching nach Mass" is our pick), session length wording, "Offensive Line", whether the Premium package features stay now that it is priced on request
-- Deploy the 23 Nov changes to staging (`./deploy.sh`)
+- Deploy the 1 Dec changes to staging (`./deploy.sh`)
 - Business cards: Thomas picks A or C; then export vector PDFs from the Figma print frames and order
 
 - Confirm on a phone that the header no longer jitters; if it does, turn off the `pulse-line` animation on the header next
